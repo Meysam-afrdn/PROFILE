@@ -1,0 +1,108 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: rgb(0, 0, 0);
+}
+
+.titlebar {
+    margin: 0;
+    position: fixed;
+    top: 0;
+    padding: 0;
+    width: 100%;
+    height: 60px;
+    box-shadow: 0 0 3px #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    background-color: #c4c4c4;
+}
+
+.titlebar li a {
+    font-size: 1.5em;
+    padding: 10px 20px;
+    text-decoration: none;
+    color:#22009e;
+}
+
+.my-navbar li {
+    font-size: 1.2em;
+    padding: 10px 10px;
+    text-decoration: none;
+    list-style-type: none;
+    color:#003fb4;
+}
+
+.my-navbar {
+    margin: 0px;
+    width: 120px;
+    position: fixed;
+    top: 0; 
+    box-shadow: 0 0 3px #000000;
+    left: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    list-style-type: none;
+    background-color: #c4c4c4;
+}
+
+main {
+    padding: 10px 20px;
+    margin-left: 120px;
+    margin-top: 60px;
+    background-color: #2b2b2b;
+}
+
+.my-card {
+    padding: 20px;
+    margin: 10px 0px;
+    border-radius: 20px;
+    box-shadow: 0 0 3px #ffffff;
+    background-color: #c4c4c4;
+}
+
+.profile {
+    display: flex;
+}
+
+.profile-avatar {
+    width: 40%;
+    display: flex;
+    align-items: center;
+}
+
+.profile-avatar img {
+    border-radius: 50%;
+    width: 40%;
+    aspect-ratio: 50%;
+    object-fit: cover;
+}
+
+.profile-avatar ul {
+margin: 0;
+padding: 10px;
+list-style-type: none;
+}
+
+.profile-avatar ul li {
+    font-size: 1.3em;
+    padding: 15px;
+    font-weight: bold;
+}
+.gallery {
+    padding: 10px 0px;
+    text-align: center;
+}
+
+.gallery img {
+    margin: 5px;
+    width: 22%;
+    border-radius: 20px;
+    aspect-ratio:2/3;
+    object-fit: cover;
+}
